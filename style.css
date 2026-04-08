@@ -389,3 +389,10 @@ textarea {
   direction: rtl;
   text-align: right;
 }
+
+#popup {
+  position: absolute;
+  max-width: 200px;
+  word-wrap: break-word;
+  z-index: 1000;
+}

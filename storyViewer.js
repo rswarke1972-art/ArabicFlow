@@ -53,21 +53,33 @@ document.getElementById("storyTitle").after(hint);
 function showPopup(event, wordObj) {
   const popup = document.getElementById("popup");
 
-  const parts = wordObj.word.split(" (");
-  const arabic = parts[0];
-  const latin = parts[1] ? parts[1].replace(")", "") : "";
-
   popup.innerHTML = `
-    <div style="text-align:center;">
-      <h2>${arabic}</h2>
-      <p><strong>Sound:</strong> ${latin}</p>
-      <p><strong>Meaning:</strong> ${wordObj.meaning || ""}</p>
-    </div>
+    <strong>${wordObj.word}</strong><br>
+    ${wordObj.meaning || ""}
   `;
 
   popup.style.display = "block";
-  popup.style.left = event.pageX + "px";
-  popup.style.top = (event.pageY - 40) + "px";
+
+  // 🔥 SCREEN WIDTH
+  const screenWidth = window.innerWidth;
+  const popupWidth = 200; // adjust if needed
+
+  let left = event.pageX;
+  let top = event.pageY - 40;
+
+  // ✅ FIX RIGHT OVERFLOW
+  if (left + popupWidth > screenWidth) {
+    left = screenWidth - popupWidth - 10;
+  }
+
+  // ✅ FIX LEFT EDGE
+  if (left < 10) {
+    left = 10;
+  }
+
+  // APPLY
+  popup.style.left = left + "px";
+  popup.style.top = top + "px";
 }
 
 
