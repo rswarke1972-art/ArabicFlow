@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stories | ArabicFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="back-btn" onclick="goBack()">← Back</button>
+
+<h2>📖 Select Dialect</h2>
+
+<div class="level-buttons">
+  <button onclick="goToDialect('msa')">Modern Standard Arabic</button>
+  <button onclick="goToDialect('egyptian')">Egyptian</button>
+  <button onclick="goToDialect('levantine')">Levantine</button>
+  <button onclick="goToDialect('gulf')">Gulf</button>
+  <button onclick="goToDialect('maghrebi')">Maghrebi (Darija)</button>
+</div>
+
+<script>
+function goBack() {
+  window.history.back();
+}
+
+function goToDialect(dialect) {
+  localStorage.setItem("dialect", dialect);
+  window.location.href = "dialect.html";
+}
+</script>
+
+</body>
+</html>

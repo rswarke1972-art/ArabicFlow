@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArabicFlow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>ArabicFlow 🇸🇦</h1>
+
+    <div class="level-buttons">
+
+      <!-- Characters Section -->
+      <button onclick="openCharacters()">Arabic Characters</button>
+
+      <!-- Stories Section -->
+      <button onclick="goToStories()">Stories (Dialects)</button>
+
+      <hr>
+
+      <!-- Features -->
+      <button onclick="location.href='quiz.html'">Quiz Mode</button>
+      <button onclick="location.href='search.html'">Search Word</button>
+      <button onclick="location.href='contact.html'">Contact Us</button>
+
+    </div>
+  </div>
+
+  <script>
+
+    function openCharacters() {
+      // we can use this later for levels (basic, advanced)
+      localStorage.setItem("level", "basic");
+      window.location.href = "characters.html";
+    }
+
+    function goToStories() {
+      window.location.href = "stories.html";
+    }
+
+  </script>
+
+</body>
+</html>

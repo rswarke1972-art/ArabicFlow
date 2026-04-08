@@ -1,0 +1,391 @@
+/* ===== GLOBAL ===== */
+body {
+  margin: 0;
+  padding: 0;
+  background: #0f172a;
+  color: white;
+  font-family: 'Segoe UI', Arial, 'Noto Naskh Arabic', sans-serif;
+  text-align: center;
+  direction: rtl; /* ✅ Arabic support */
+}
+
+/* ===== CONTAINER ===== */
+.container {
+  width: 90%;
+  max-width: 500px;
+  margin: 80px auto;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  font-size: 28px;
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 26px;
+}
+
+p {
+  font-size: 16px;
+}
+
+/* ===== BUTTONS ===== */
+button {
+  width: 90%;
+  max-width: 300px;
+  padding: 14px;
+  margin: 10px auto;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #22c55e;
+  color: black;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+.level-buttons {
+  display: flex;
+  flex-direction: column;   /* 🔥 THIS FIXES IT */
+  align-items: center;
+  gap: 15px;
+}
+
+/* ===== MENU BUTTONS ===== */
+.level-buttons button {
+  background: #1e293b;
+  color: white;
+}
+
+.level-buttons button:hover {
+  background: #334155;
+}
+
+/* ===== BACK BUTTON ===== */
+.back-btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 16px;
+  background: #334155;
+  color: white;
+  border-radius: 8px;
+}
+
+.back-btn:hover {
+  background: #475569;
+}
+
+/* ===== CHARACTER LIST ===== */
+#characterList button {
+  background: #0ea5e9;
+  color: white;
+  font-size: 22px;
+}
+
+#characterList button:hover {
+  background: #0284c7;
+}
+
+/* ===== VIEWER CARD ===== */
+.viewer-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  margin: 20px auto;
+  max-width: 400px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.4);
+}
+
+/* ===== CHARACTER DISPLAY ===== */
+#charDisplay {
+  font-size: 90px;
+  margin: 10px 0;
+  font-weight: bold;
+  direction: rtl;
+}
+
+.info-text {
+  font-size: 20px;
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+/* ===== INFO BOX ===== */
+.info-box {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px auto;
+  max-width: 400px;
+}
+
+.example-text {
+  color: #94a3b8;
+  font-style: italic;
+}
+
+.explanation {
+  margin-top: 10px;
+  color: #cbd5f5;
+}
+
+/* ===== CHARACTER AREA ===== */
+#character {
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  background: #0f172a;
+  border: 2px solid #334155;
+  border-radius: 10px;
+}
+
+/* ===== ACTION BUTTONS ===== */
+.action-btn {
+  background: #22c55e;
+  margin: 5px;
+}
+
+.action-btn:hover {
+  background: #16a34a;
+}
+
+/* ===== QUIZ ===== */
+.quiz-types {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.quiz-types button {
+  width: auto;
+  padding: 10px 14px;
+  background: #334155;
+  color: white;
+}
+
+.quiz-types button:hover {
+  background: #475569;
+}
+
+#options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#options button {
+  width: 90%;
+  max-width: 320px;
+  margin: 8px 0;
+  padding: 14px;
+  background: #0ea5e9;
+  color: white;
+}
+
+#options button:hover {
+  background: #0284c7;
+}
+
+#questionChar {
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+#score {
+  font-size: 20px;
+  color: #38bdf8;
+}
+
+#result {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* ===== INPUTS ===== */
+input, textarea {
+  width: 90%;
+  max-width: 300px;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+}
+
+/* ===== SEARCH ===== */
+#searchInput {
+  text-align: right;
+  direction: rtl;
+  font-size: 18px;
+}
+
+.result-card {
+  background: #1e293b;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 12px;
+  max-width: 320px;
+  cursor: pointer;
+}
+
+.result-card:hover {
+  background: #334155;
+}
+
+/* ===== STORIES ===== */
+#storyList {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.story-btn {
+  background: #1e293b;
+  padding: 18px 30px;
+  font-size: 18px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+.story-btn:hover {
+  background: #38bdf8;
+  color: black;
+  transform: scale(1.05);
+}
+
+.story-levels {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.story-levels button {
+  width: auto;
+  padding: 10px 14px;
+  background: #334155;
+  color: white;
+}
+
+.story-levels button:hover {
+  background: #475569;
+}
+
+/* ===== STORY VIEWER ===== */
+#storyContainer {
+  max-width: 900px;
+  margin: 120px auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  direction: rtl;
+  gap: 12px;
+  font-size: 32px;
+}
+
+.word {
+  background: #1e293b;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.word:hover {
+  background: #38bdf8;
+  color: black;
+  transform: scale(1.1);
+}
+
+.word.active {
+  background: #22c55e;
+  color: black;
+}
+
+/* ===== POPUP ===== */
+#popup {
+  position: fixed;
+  background: #1e293b;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  display: none;
+  z-index: 1000;
+  min-width: 120px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 480px) {
+  h1 { font-size: 24px; }
+  #charDisplay { font-size: 60px; }
+  #character { width: 150px; height: 150px; }
+}
+
+/* ===== CONTACT FORM ===== */
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+#status {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+/* ===== FORMS CONTAINER ===== */
+.forms-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+/* ===== EACH FORM CARD ===== */
+.form-card {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 350px;
+  margin: 0 auto;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+/* ===== CHARACTER INSIDE BOX ===== */
+.form-char {
+  font-size: 60px;
+  margin: 10px 0;
+  background: #0f172a;
+  padding: 20px;
+  border-radius: 10px;
+  border: 2px solid #334155;
+}
+
+/* ===== FORM TITLE ===== */
+.form-card h3 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+/* ===== EXAMPLE TEXT ===== */
+.form-card p {
+  margin-top: 8px;
+  color: #94a3b8;
+}
+
+#storyContainer {
+  direction: rtl;
+  text-align: right;
+}
