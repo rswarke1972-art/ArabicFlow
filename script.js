@@ -3,7 +3,7 @@ let data = {};
 let charObj = JSON.parse(localStorage.getItem("character"));
 
 // ===== LOAD DATA =====
-fetch("data.json")
+fetch("data/characters.json")
   .then(res => res.json())
   .then(json => {
     data = json;
@@ -55,10 +55,12 @@ document.getElementById("finExample").innerHTML =
 function playSound() {
   if (!charObj || !charObj.sound) return;
 
-  const utterance = new SpeechSynthesisUtterance(charObj.sound);
-
-  // Arabic language
-  utterance.lang = "ar-SA";
-
-  speechSynthesis.speak(utterance);
+  if (window.AudioSystem) {
+    window.AudioSystem.play(charObj.sound);
+  } else {
+    // Fallback if audio.js isn't loaded
+    const utterance = new SpeechSynthesisUtterance(charObj.sound);
+    utterance.lang = "ar-SA";
+    speechSynthesis.speak(utterance);
+  }
 }

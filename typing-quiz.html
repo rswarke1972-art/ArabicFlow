@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Typing Quiz | ArabicFlow</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .quiz-container {
+        margin-top: 40px;
+    }
+    .question-box {
+        background: #1e293b;
+        padding: 30px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+    }
+    .question-text {
+        font-size: 32px;
+        margin-bottom: 10px;
+        font-weight: bold;
+    }
+    .input-box {
+        width: 100%;
+        max-width: 400px;
+        padding: 15px;
+        font-size: 20px;
+        border-radius: 8px;
+        border: 2px solid #334155;
+        background: #0f172a;
+        color: white;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .input-box:focus {
+        outline: none;
+        border-color: #38bdf8;
+    }
+    .feedback {
+        font-size: 24px;
+        font-weight: bold;
+        margin-top: 20px;
+        min-height: 30px;
+    }
+    .srs-buttons {
+        display: none;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+    .srs-btn {
+        width: auto;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+        color: white;
+        cursor: pointer;
+        border: none;
+    }
+    .btn-again { background: #ef4444; }
+    .btn-hard { background: #f97316; }
+    .btn-good { background: #22c55e; color: black; }
+    .btn-easy { background: #3b82f6; }
+    #stats {
+      margin-top: 20px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<a href="index.html" class="back-btn">⬅ Dashboard</a>
+
+<div class="container quiz-container">
+  <h1>Active Recall ✍️</h1>
+
+  <p id="stats">Reviews Due: 0</p>
+
+  <div class="question-box">
+    <div id="directionHint" style="color: #94a3b8; font-size: 14px; margin-bottom: 5px;">Translate to Arabic:</div>
+    <div id="question" class="question-text">Loading...</div>
+    <input type="text" id="answerInput" class="input-box" placeholder="Type here..." autocomplete="off">
+    <button id="submitBtn" onclick="checkAnswer()">Submit</button>
+  </div>
+
+  <div id="feedback" class="feedback"></div>
+
+  <!-- SRS Rating Buttons (Shown after answering) -->
+  <div id="srsControls" class="srs-buttons">
+      <button class="srs-btn btn-again" onclick="gradeAnswer(1)">Again</button>
+      <button class="srs-btn btn-hard" onclick="gradeAnswer(2)">Hard</button>
+      <button class="srs-btn btn-good" onclick="gradeAnswer(3)">Good</button>
+      <button class="srs-btn btn-easy" onclick="gradeAnswer(4)">Easy</button>
+  </div>
+
+</div>
+
+<script src="js/srs.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/typing-quiz.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listening Quiz | ArabicFlow</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .quiz-container {
+        margin-top: 40px;
+    }
+    .question-box {
+        background: #1e293b;
+        padding: 30px;
+        border-radius: 12px;
+        margin-bottom: 20px;
+    }
+    .play-btn {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        font-size: 60px;
+        background: #0ea5e9;
+        color: white;
+        border: none;
+        cursor: pointer;
+        margin: 0 auto 20px auto;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .play-btn:hover {
+        background: #0284c7;
+    }
+    .options-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    .option-btn {
+        background: #334155;
+        padding: 15px;
+        border-radius: 8px;
+        font-size: 18px;
+        cursor: pointer;
+        color: white;
+        border: 2px solid transparent;
+    }
+    .option-btn:hover {
+        background: #475569;
+    }
+    .option-btn.correct { background: #22c55e; color: black; }
+    .option-btn.wrong { background: #ef4444; color: white; }
+
+    .feedback {
+        font-size: 24px;
+        font-weight: bold;
+        margin-top: 20px;
+        min-height: 30px;
+    }
+    .srs-buttons {
+        display: none;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 20px;
+    }
+    .srs-btn {
+        width: auto;
+        padding: 10px 20px;
+        font-size: 16px;
+        border-radius: 8px;
+        color: white;
+        cursor: pointer;
+        border: none;
+    }
+    .btn-again { background: #ef4444; }
+    .btn-hard { background: #f97316; }
+    .btn-good { background: #22c55e; color: black; }
+    .btn-easy { background: #3b82f6; }
+    #stats {
+      margin-top: 20px;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+<a href="index.html" class="back-btn">⬅ Dashboard</a>
+
+<div class="container quiz-container">
+  <h1>Listening Comprehension 🎧</h1>
+
+  <p id="stats">Reviews Due: 0</p>
+
+  <div class="question-box">
+    <button class="play-btn" onclick="playCurrentAudio()">▶</button>
+    <div id="optionsContainer" class="options-grid"></div>
+  </div>
+
+  <div id="feedback" class="feedback"></div>
+
+  <!-- SRS Rating Buttons (Shown after answering) -->
+  <div id="srsControls" class="srs-buttons">
+      <button class="srs-btn btn-again" onclick="gradeAnswer(1)">Again</button>
+      <button class="srs-btn btn-hard" onclick="gradeAnswer(2)">Hard</button>
+      <button class="srs-btn btn-good" onclick="gradeAnswer(3)">Good</button>
+      <button class="srs-btn btn-easy" onclick="gradeAnswer(4)">Easy</button>
+  </div>
+
+</div>
+
+<script src="js/audio.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/listening-quiz.js"></script>
+
+</body>
+</html>

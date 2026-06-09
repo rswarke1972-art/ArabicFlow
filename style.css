@@ -31,7 +31,9 @@ p {
 }
 
 /* ===== BUTTONS ===== */
-button {
+button, .nav-btn {
+  display: block;
+  box-sizing: border-box;
   width: 90%;
   max-width: 300px;
   padding: 14px;

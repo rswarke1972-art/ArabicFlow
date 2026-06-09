@@ -16,10 +16,20 @@
   <div id="storyContainer"></div>
 </div>
 
+
+<div id="vocabSection" style="margin-top: 40px; border-top: 2px solid #334155; padding-top: 20px;">
+    <h2>Story Vocabulary</h2>
+    <p>Add these words to your daily review queue to master them.</p>
+    <button id="addVocabBtn" onclick="addStoryVocabToSRS()" style="background: #0ea5e9; color: white;">➕ Add to Reviews</button>
+    <p id="vocabStatus" style="color: #22c55e; display: none;"></p>
+</div>
+
 <!-- Popup for word meaning -->
 <div id="popup"></div>
 
 <!-- ✅ New script -->
+<script src="js/srs.js"></script>
+<script src="js/progress.js"></script>
 <script src="storyViewer.js"></script>
 
 <script>
