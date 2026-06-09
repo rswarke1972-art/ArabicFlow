@@ -2,44 +2,126 @@
 <html lang="en">
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ArabicFlow</title>
+  <title>ArabicFlow Dashboard</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .dashboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #1e293b;
+      padding: 15px 20px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .stat-box {
+      text-align: center;
+    }
+    .stat-box h3 {
+      margin: 0;
+      color: #94a3b8;
+      font-size: 14px;
+    }
+    .stat-box p {
+      margin: 5px 0 0;
+      font-size: 20px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+    .review-banner {
+      background: #22c55e;
+      color: #0f172a;
+      padding: 20px;
+      border-radius: 12px;
+      cursor: pointer;
+      text-align: center;
+      margin-bottom: 20px;
+      transition: transform 0.2s;
+    }
+    .review-banner:hover {
+      transform: scale(1.02);
+      background: #16a34a;
+    }
+    .review-banner h2 {
+      margin: 0;
+      font-size: 24px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .grid-card {
+      background: #1e293b;
+      padding: 15px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .grid-card h3 {
+      color: #94a3b8;
+      font-size: 14px;
+      margin: 0 0 10px 0;
+    }
+    .grid-card p {
+      margin: 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+  </style>
 </head>
 <body>
 
   <div class="container">
     <h1>ArabicFlow 🇸🇦</h1>
 
-    <div class="level-buttons">
-
-      <!-- Characters Section -->
-      <button onclick="openCharacters()">Arabic Characters</button>
-
-      <!-- Stories Section -->
-      <button onclick="goToStories()">Stories (Dialects)</button>
-
-      <hr>
-
-      <!-- Features -->
-      <button onclick="location.href='quiz.html'">Quiz Mode</button>
-      <button onclick="location.href='search.html'">Search Word</button>
-      <button onclick="location.href='contact.html'">Contact Us</button>
-
+    <div class="dashboard-header">
+      <div class="stat-box">
+        <h3>Current Streak</h3>
+        <p id="streak">🔥 0 Days</p>
+      </div>
+      <div class="stat-box">
+        <h3>Daily Goal</h3>
+        <p id="dailyGoal">0 / 20 Completed</p>
+      </div>
     </div>
+
+    <!-- Primary Action -->
+    <div class="review-banner" onclick="startReview()">
+      <h2 id="reviewsDue">0 Reviews Due</h2>
+      <p style="margin:5px 0 0; font-weight:bold;">Review Now ➔</p>
+    </div>
+
+    <div class="grid">
+      <div class="grid-card">
+        <h3>Vocabulary Learned</h3>
+        <p id="wordsLearned">0</p>
+      </div>
+      <div class="grid-card">
+        <h3>Stories Completed</h3>
+        <p id="storiesCompleted">0</p>
+      </div>
+    </div>
+
+    <h2>Learn & Practice</h2>
+    <div class="level-buttons">
+      <a href="characters.html" class="nav-btn">Arabic Alphabet</a>
+      <a href="stories.html" class="nav-btn">Stories (Dialects)</a>
+      <a href="typing-quiz.html" class="nav-btn">Typing Quiz</a>
+      <a href="listening-quiz.html" class="nav-btn">Listening Quiz</a>
+      <a href="search.html" class="nav-btn">Search Dictionary</a>
+    </div>
+
   </div>
 
+  <script src="js/srs.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/dashboard.js"></script>
   <script>
-
-    function openCharacters() {
-      // we can use this later for levels (basic, advanced)
-      localStorage.setItem("level", "basic");
-      window.location.href = "characters.html";
+    function startReview() {
+      window.location.href = 'typing-quiz.html'; // Default to typing quiz for reviews for now
     }
-
-    function goToStories() {
-      window.location.href = "stories.html";
-    }
-
   </script>
 
 </body>

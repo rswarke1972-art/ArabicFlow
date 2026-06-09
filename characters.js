@@ -1,6 +1,6 @@
 // ===== GLOBAL DATA =====
 let data = {};
-let characters = data.characters;
+let characters = [];
 
 // ===== SAVE SCROLL POSITION =====
 window.addEventListener("scroll", () => {
@@ -8,17 +8,18 @@ window.addEventListener("scroll", () => {
 });
 
 // ===== LOAD DATA =====
-fetch("data.json")
+fetch("data/characters.json")
   .then(res => res.json())
   .then(json => {
     data = json;
+    characters = data.characters;
 
     console.log("Arabic data loaded:", data);
 
     loadCharacters();
   })
   .catch(err => {
-    console.error("Failed to load data.json", err);
+    console.error("Failed to load data/characters.json", err);
   });
 
 
@@ -28,7 +29,7 @@ function loadCharacters() {
   listDiv.innerHTML = "";
 
   // 🔥 IMPORTANT: data should be an array now
-  if (!data || data.length === 0) {
+  if (!data || !data.characters || data.characters.length === 0) {
     listDiv.innerHTML = `<p>No characters found</p>`;
     return;
   }

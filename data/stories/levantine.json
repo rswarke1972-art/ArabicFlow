@@ -1,0 +1,690 @@
+{
+  "stories": {
+    "story1": {
+      "title": "الصبح (el-sobh)",
+      "content": [
+        {
+          "word": "الصبح (el-sobh)",
+          "meaning": "morning"
+        },
+        {
+          "word": "صحى (saHa)",
+          "meaning": "woke up"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy/young man"
+        },
+        {
+          "word": "بدري (badri)",
+          "meaning": "early"
+        },
+        {
+          "word": "قام (qaam)",
+          "meaning": "got up"
+        },
+        {
+          "word": "من (min)",
+          "meaning": "from"
+        },
+        {
+          "word": "التخت (el-takht)",
+          "meaning": "the bed"
+        },
+        {
+          "word": "غسل (ghasal)",
+          "meaning": "washed"
+        },
+        {
+          "word": "وجهه (wijho)",
+          "meaning": "his face"
+        },
+        {
+          "word": "لبس (libis)",
+          "meaning": "wore"
+        },
+        {
+          "word": "تيابه (tyaabo)",
+          "meaning": "his clothes"
+        },
+        {
+          "word": "أكل (akal)",
+          "meaning": "ate"
+        },
+        {
+          "word": "فطور (ftoor)",
+          "meaning": "breakfast"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "أنا (ana)",
+          "meaning": "I"
+        },
+        {
+          "word": "جاهز (jaahiz)",
+          "meaning": "ready"
+        },
+        {
+          "word": "طلع (tila3)",
+          "meaning": "went out"
+        },
+        {
+          "word": "من (min)",
+          "meaning": "from"
+        },
+        {
+          "word": "البيت (el-bayt)",
+          "meaning": "the house"
+        },
+        {
+          "word": "وراح (wi raah)",
+          "meaning": "and went"
+        },
+        {
+          "word": "عالمدرسة (3a al-madrasa)",
+          "meaning": "to the school"
+        },
+        {
+          "word": "وكان (kaan)",
+          "meaning": "and he was"
+        },
+        {
+          "word": "مبسوط (mabsoot)",
+          "meaning": "happy"
+        }
+      ]
+    },
+    "story2": {
+      "title": "بالمحل (bil-maHal)",
+      "content": [
+        {
+          "word": "راح (raah)",
+          "meaning": "went"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy/young man"
+        },
+        {
+          "word": "عالمحل (3a al-maHal)",
+          "meaning": "to the shop"
+        },
+        {
+          "word": "دخل (dakhala)",
+          "meaning": "entered"
+        },
+        {
+          "word": "وقال (aal)",
+          "meaning": "and said"
+        },
+        {
+          "word": "مرحبا (marhaba)",
+          "meaning": "hello"
+        },
+        {
+          "word": "رد (radd)",
+          "meaning": "replied"
+        },
+        {
+          "word": "البياع (el-bayya3)",
+          "meaning": "the seller"
+        },
+        {
+          "word": "أهلا (ahlan)",
+          "meaning": "welcome"
+        },
+        {
+          "word": "شو (shu)",
+          "meaning": "what"
+        },
+        {
+          "word": "بدك (baddak)",
+          "meaning": "do you want"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "بدي (baddi)",
+          "meaning": "I want"
+        },
+        {
+          "word": "تفاح (tuffaah)",
+          "meaning": "apples"
+        },
+        {
+          "word": "وموز (wi mawz)",
+          "meaning": "and bananas"
+        },
+        {
+          "word": "جاب (jaab)",
+          "meaning": "brought"
+        },
+        {
+          "word": "البياع (el-bayya3)",
+          "meaning": "the seller"
+        },
+        {
+          "word": "الحاجات (el-Hajaat)",
+          "meaning": "the items"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "هاد (haad)",
+          "meaning": "this"
+        },
+        {
+          "word": "السعر (el-se3r)",
+          "meaning": "the price"
+        },
+        {
+          "word": "دفع (dafa3)",
+          "meaning": "paid"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy"
+        },
+        {
+          "word": "وشكر (wi shakar)",
+          "meaning": "and thanked"
+        },
+        {
+          "word": "البياع (el-bayya3)",
+          "meaning": "the seller"
+        },
+        {
+          "word": "وطلع (wi tila3)",
+          "meaning": "and left"
+        },
+        {
+          "word": "وهو (wahuwa)",
+          "meaning": "while he"
+        },
+        {
+          "word": "مبسوط (mabsoot)",
+          "meaning": "happy"
+        }
+      ]
+    },
+    "story3": {
+      "title": "بالشارع (bil-shaare3)",
+      "content": [
+        {
+          "word": "بالشارع (bil-shaare3)",
+          "meaning": "in the street"
+        },
+        {
+          "word": "كان (kaan)",
+          "meaning": "there was"
+        },
+        {
+          "word": "في (fi)",
+          "meaning": "there is"
+        },
+        {
+          "word": "ناس (naas)",
+          "meaning": "people"
+        },
+        {
+          "word": "كتير (kteer)",
+          "meaning": "many"
+        },
+        {
+          "word": "ماشيين (maasheen)",
+          "meaning": "walking"
+        },
+        {
+          "word": "شاف (shaaf)",
+          "meaning": "saw"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy"
+        },
+        {
+          "word": "رفيقه (rafeeqo)",
+          "meaning": "his friend"
+        },
+        {
+          "word": "وقال (aal)",
+          "meaning": "and said"
+        },
+        {
+          "word": "كيفك (keefak)",
+          "meaning": "how are you"
+        },
+        {
+          "word": "رد (radd)",
+          "meaning": "replied"
+        },
+        {
+          "word": "رفيقه (rafeeqo)",
+          "meaning": "his friend"
+        },
+        {
+          "word": "تمام (tamaam)",
+          "meaning": "fine"
+        },
+        {
+          "word": "وين (wein)",
+          "meaning": "where"
+        },
+        {
+          "word": "رايح (raayeH)",
+          "meaning": "going"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "عالبيت (3a al-bayt)",
+          "meaning": "to home"
+        },
+        {
+          "word": "تعى (ta3a)",
+          "meaning": "come"
+        },
+        {
+          "word": "نتمشى (netmashsha)",
+          "meaning": "let’s walk"
+        },
+        {
+          "word": "مشوا (mishyo)",
+          "meaning": "they walked"
+        },
+        {
+          "word": "سوا (sawa)",
+          "meaning": "together"
+        },
+        {
+          "word": "وحكوا (wi Hakoo)",
+          "meaning": "and talked"
+        },
+        {
+          "word": "عن (3an)",
+          "meaning": "about"
+        },
+        {
+          "word": "اليوم (el-yawm)",
+          "meaning": "the day"
+        },
+        {
+          "word": "وكانوا (wa kaanoo)",
+          "meaning": "and they were"
+        },
+        {
+          "word": "مبسوطين (mabsooteen)",
+          "meaning": "happy"
+        }
+      ]
+    },
+    "story4": {
+      "title": "بالبيت (bil-bayt)",
+      "content": [
+        {
+          "word": "بالبيت (bil-bayt)",
+          "meaning": "at home"
+        },
+        {
+          "word": "رجع (raja3)",
+          "meaning": "returned"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy"
+        },
+        {
+          "word": "لقى (la'a)",
+          "meaning": "found"
+        },
+        {
+          "word": "أهله (ahlo)",
+          "meaning": "his family"
+        },
+        {
+          "word": "قاعدين (aa3deen)",
+          "meaning": "sitting"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "كيفكن (keefkon)",
+          "meaning": "how are you (plural)"
+        },
+        {
+          "word": "ردوا (raddo)",
+          "meaning": "they replied"
+        },
+        {
+          "word": "تمام (tamaam)",
+          "meaning": "fine"
+        },
+        {
+          "word": "قعد (qa3ad)",
+          "meaning": "sat"
+        },
+        {
+          "word": "معهن (ma3hon)",
+          "meaning": "with them"
+        },
+        {
+          "word": "وحكوا (wi Hakoo)",
+          "meaning": "and talked"
+        },
+        {
+          "word": "عن (3an)",
+          "meaning": "about"
+        },
+        {
+          "word": "اليوم (el-yawm)",
+          "meaning": "the day"
+        },
+        {
+          "word": "وبعدين (we ba3deen)",
+          "meaning": "and then"
+        },
+        {
+          "word": "أكلوا (akaloo)",
+          "meaning": "they ate"
+        },
+        {
+          "word": "أكل (akl)",
+          "meaning": "food"
+        },
+        {
+          "word": "طيب (tayyeb)",
+          "meaning": "good"
+        },
+        {
+          "word": "وضحكوا (wi deHkoo)",
+          "meaning": "and laughed"
+        },
+        {
+          "word": "وبالأخير (bil-akhheer)",
+          "meaning": "and in the end"
+        },
+        {
+          "word": "ناموا (naamoo)",
+          "meaning": "they slept"
+        },
+        {
+          "word": "وهن (we hon)",
+          "meaning": "while they"
+        },
+        {
+          "word": "مبسوطين (mabsooteen)",
+          "meaning": "happy"
+        }
+      ]
+    },
+    "story5": {
+      "title": "بالمطعم (bil-mat3am)",
+      "content": [
+        {
+          "word": "بالمطعم (bil-mat3am)",
+          "meaning": "in the restaurant"
+        },
+        {
+          "word": "راح (raah)",
+          "meaning": "went"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy"
+        },
+        {
+          "word": "قعد (qa3ad)",
+          "meaning": "sat"
+        },
+        {
+          "word": "على (3ala)",
+          "meaning": "on"
+        },
+        {
+          "word": "الطاولة (el-taawle)",
+          "meaning": "the table"
+        },
+        {
+          "word": "إجا (ija)",
+          "meaning": "came"
+        },
+        {
+          "word": "الجرسون (el-jarsoon)",
+          "meaning": "the waiter"
+        },
+        {
+          "word": "وقال (aal)",
+          "meaning": "and said"
+        },
+        {
+          "word": "شو (shu)",
+          "meaning": "what"
+        },
+        {
+          "word": "بدك (baddak)",
+          "meaning": "do you want"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "بدي (baddi)",
+          "meaning": "I want"
+        },
+        {
+          "word": "أكل (akl)",
+          "meaning": "food"
+        },
+        {
+          "word": "طيب (tayyeb)",
+          "meaning": "good"
+        },
+        {
+          "word": "جاب (jaab)",
+          "meaning": "brought"
+        },
+        {
+          "word": "الجرسون (el-jarsoon)",
+          "meaning": "the waiter"
+        },
+        {
+          "word": "الأكل (el-akl)",
+          "meaning": "the food"
+        },
+        {
+          "word": "أكل (akal)",
+          "meaning": "ate"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy"
+        },
+        {
+          "word": "وقال (aal)",
+          "meaning": "and said"
+        },
+        {
+          "word": "الأكل (el-akl)",
+          "meaning": "the food"
+        },
+        {
+          "word": "كتير (kteer)",
+          "meaning": "very"
+        },
+        {
+          "word": "طيب (tayyeb)",
+          "meaning": "good"
+        },
+        {
+          "word": "دفع (dafa3)",
+          "meaning": "paid"
+        },
+        {
+          "word": "وشكر (wi shakar)",
+          "meaning": "and thanked"
+        },
+        {
+          "word": "الجرسون (el-jarsoon)",
+          "meaning": "the waiter"
+        },
+        {
+          "word": "وطلع (wi tila3)",
+          "meaning": "and left"
+        },
+        {
+          "word": "وهو (wahuwa)",
+          "meaning": "while he"
+        },
+        {
+          "word": "مبسوط (mabsoot)",
+          "meaning": "happy"
+        }
+      ]
+    },
+    "story6": {
+      "title": "يوم تعب وتعلم (yawm ta3ab w ta3allom)",
+      "content": [
+        {
+          "word": "في (fi)",
+          "meaning": "in"
+        },
+        {
+          "word": "يوم (yawm)",
+          "meaning": "day"
+        },
+        {
+          "word": "جديد (jdeed)",
+          "meaning": "new"
+        },
+        {
+          "word": "صحى (saHa)",
+          "meaning": "woke up"
+        },
+        {
+          "word": "الشب (el-shab)",
+          "meaning": "the boy"
+        },
+        {
+          "word": "وكان (kaan)",
+          "meaning": "and he was"
+        },
+        {
+          "word": "حاسس (Haasis)",
+          "meaning": "feeling"
+        },
+        {
+          "word": "بتعب (bita3ab)",
+          "meaning": "tired"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "مش (mish)",
+          "meaning": "not"
+        },
+        {
+          "word": "بدي (baddi)",
+          "meaning": "want"
+        },
+        {
+          "word": "أتحرك (atHarrak)",
+          "meaning": "to move"
+        },
+        {
+          "word": "بس (bas)",
+          "meaning": "but"
+        },
+        {
+          "word": "فكر (fakkar)",
+          "meaning": "thought"
+        },
+        {
+          "word": "شوي (shway)",
+          "meaning": "a little"
+        },
+        {
+          "word": "وقال (wa 'aal)",
+          "meaning": "and said"
+        },
+        {
+          "word": "لازم (laazem)",
+          "meaning": "must"
+        },
+        {
+          "word": "حاول (Haawel)",
+          "meaning": "try"
+        },
+        {
+          "word": "قام (qaam)",
+          "meaning": "got up"
+        },
+        {
+          "word": "وبلش (w ballash)",
+          "meaning": "and started"
+        },
+        {
+          "word": "يدرس (yidros)",
+          "meaning": "study"
+        },
+        {
+          "word": "تعلم (ta3allam)",
+          "meaning": "learned"
+        },
+        {
+          "word": "أشياء (ashyaa)",
+          "meaning": "things"
+        },
+        {
+          "word": "جديدة (jdeede)",
+          "meaning": "new"
+        },
+        {
+          "word": "وبالأخير (bil-akhheer)",
+          "meaning": "and in the end"
+        },
+        {
+          "word": "قال (aal)",
+          "meaning": "said"
+        },
+        {
+          "word": "أنا (ana)",
+          "meaning": "I"
+        },
+        {
+          "word": "عملت (3amalt)",
+          "meaning": "did"
+        },
+        {
+          "word": "شي (shi)",
+          "meaning": "something"
+        },
+        {
+          "word": "منيح (mneeH)",
+          "meaning": "good"
+        },
+        {
+          "word": "وكان (kaan)",
+          "meaning": "and he was"
+        },
+        {
+          "word": "مبسوط (mabsoot)",
+          "meaning": "happy"
+        }
+      ]
+    }
+  }
+}

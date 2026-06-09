@@ -1,0 +1,732 @@
+{
+  "characters": [
+    {
+      "char": "ا",
+      "sound": "alif",
+      "isolated": "ا",
+      "initial": "ا",
+      "medial": "ـا",
+      "final": "ـا",
+      "examples": {
+        "isolated": {
+          "word": "أسد (asad)",
+          "meaning": "lion"
+        },
+        "initial": {
+          "word": "أمل (amal)",
+          "meaning": "hope"
+        },
+        "medial": {
+          "word": "رأس (ra's)",
+          "meaning": "head"
+        },
+        "final": {
+          "word": "سماء (samaa)",
+          "meaning": "sky"
+        }
+      }
+    },
+    {
+      "char": "ب",
+      "sound": "ba",
+      "isolated": "ب",
+      "initial": "بـ",
+      "medial": "ـبـ",
+      "final": "ـب",
+      "examples": {
+        "isolated": {
+          "word": "باب (baab)",
+          "meaning": "door"
+        },
+        "initial": {
+          "word": "بيت (bayt)",
+          "meaning": "house"
+        },
+        "medial": {
+          "word": "كبير (kabeer)",
+          "meaning": "big"
+        },
+        "final": {
+          "word": "حب (hub)",
+          "meaning": "love"
+        }
+      }
+    },
+    {
+      "char": "ت",
+      "sound": "ta",
+      "isolated": "ت",
+      "initial": "تـ",
+      "medial": "ـتـ",
+      "final": "ـت",
+      "examples": {
+        "isolated": {
+          "word": "بيت (bayt)",
+          "meaning": "house"
+        },
+        "initial": {
+          "word": "تمر (tamr)",
+          "meaning": "dates"
+        },
+        "medial": {
+          "word": "كتاب (kitaab)",
+          "meaning": "book"
+        },
+        "final": {
+          "word": "وقت (waqt)",
+          "meaning": "time"
+        }
+      }
+    },
+    {
+      "char": "ث",
+      "sound": "tha",
+      "isolated": "ث",
+      "initial": "ثـ",
+      "medial": "ـثـ",
+      "final": "ـث",
+      "examples": {
+        "isolated": {
+          "word": "مثل (mathal)",
+          "meaning": "example"
+        },
+        "initial": {
+          "word": "ثعلب (tha'lab)",
+          "meaning": "fox"
+        },
+        "medial": {
+          "word": "كثير (katheer)",
+          "meaning": "many"
+        },
+        "final": {
+          "word": "بحث (bahth)",
+          "meaning": "search"
+        }
+      }
+    },
+    {
+      "char": "ج",
+      "sound": "jeem",
+      "isolated": "ج",
+      "initial": "جـ",
+      "medial": "ـجـ",
+      "final": "ـج",
+      "examples": {
+        "isolated": {
+          "word": "جمل (jamal)",
+          "meaning": "camel"
+        },
+        "initial": {
+          "word": "جبل (jabal)",
+          "meaning": "mountain"
+        },
+        "medial": {
+          "word": "رجل (rajul)",
+          "meaning": "man"
+        },
+        "final": {
+          "word": "برج (burj)",
+          "meaning": "tower"
+        }
+      }
+    },
+    {
+      "char": "ح",
+      "sound": "ha",
+      "isolated": "ح",
+      "initial": "حـ",
+      "medial": "ـحـ",
+      "final": "ـح",
+      "examples": {
+        "isolated": {
+          "word": "حلم (hulm)",
+          "meaning": "dream"
+        },
+        "initial": {
+          "word": "حبل (habl)",
+          "meaning": "rope"
+        },
+        "medial": {
+          "word": "بحر (bahr)",
+          "meaning": "sea"
+        },
+        "final": {
+          "word": "ملح (milh)",
+          "meaning": "salt"
+        }
+      }
+    },
+    {
+      "char": "خ",
+      "sound": "kha",
+      "isolated": "خ",
+      "initial": "خـ",
+      "medial": "ـخـ",
+      "final": "ـخ",
+      "examples": {
+        "isolated": {
+          "word": "خبز (khubz)",
+          "meaning": "bread"
+        },
+        "initial": {
+          "word": "خيل (khayl)",
+          "meaning": "horses"
+        },
+        "medial": {
+          "word": "بخيل (bakheel)",
+          "meaning": "stingy"
+        },
+        "final": {
+          "word": "شيخ (shaykh)",
+          "meaning": "elder"
+        }
+      }
+    },
+    {
+      "char": "د",
+      "sound": "dal",
+      "isolated": "د",
+      "initial": "د",
+      "medial": "ـد",
+      "final": "ـد",
+      "examples": {
+        "isolated": {
+          "word": "دب (dubb)",
+          "meaning": "bear"
+        },
+        "initial": {
+          "word": "درس (dars)",
+          "meaning": "lesson"
+        },
+        "medial": {
+          "word": "يد (yad)",
+          "meaning": "hand"
+        },
+        "final": {
+          "word": "ولد (walad)",
+          "meaning": "boy"
+        }
+      }
+    },
+    {
+      "char": "ذ",
+      "sound": "dhal",
+      "isolated": "ذ",
+      "initial": "ذ",
+      "medial": "ـذ",
+      "final": "ـذ",
+      "examples": {
+        "isolated": {
+          "word": "ذهب (dhahab)",
+          "meaning": "gold"
+        },
+        "initial": {
+          "word": "ذيل (dhayl)",
+          "meaning": "tail"
+        },
+        "medial": {
+          "word": "هذا (haadha)",
+          "meaning": "this"
+        },
+        "final": {
+          "word": "لذ (ladh)",
+          "meaning": "rare/pleasant (classical usage)"
+        }
+      }
+    },
+    {
+      "char": "ر",
+      "sound": "ra",
+      "isolated": "ر",
+      "initial": "ر",
+      "medial": "ـر",
+      "final": "ـر",
+      "examples": {
+        "isolated": {
+          "word": "رجل (rajul)",
+          "meaning": "man"
+        },
+        "initial": {
+          "word": "رأس (ra's)",
+          "meaning": "head"
+        },
+        "medial": {
+          "word": "نور (noor)",
+          "meaning": "light"
+        },
+        "final": {
+          "word": "قمر (qamar)",
+          "meaning": "moon"
+        }
+      }
+    },
+    {
+      "char": "ز",
+      "sound": "zay",
+      "isolated": "ز",
+      "initial": "ز",
+      "medial": "ـز",
+      "final": "ـز",
+      "examples": {
+        "isolated": {
+          "word": "زيت (zayt)",
+          "meaning": "oil"
+        },
+        "initial": {
+          "word": "زهر (zahr)",
+          "meaning": "flower"
+        },
+        "medial": {
+          "word": "ميزان (meezaan)",
+          "meaning": "scale"
+        },
+        "final": {
+          "word": "كنز (kanz)",
+          "meaning": "treasure"
+        }
+      }
+    },
+    {
+      "char": "س",
+      "sound": "seen",
+      "isolated": "س",
+      "initial": "سـ",
+      "medial": "ـسـ",
+      "final": "ـس",
+      "examples": {
+        "isolated": {
+          "word": "سمك (samak)",
+          "meaning": "fish"
+        },
+        "initial": {
+          "word": "سلام (salaam)",
+          "meaning": "peace"
+        },
+        "medial": {
+          "word": "مسجد (masjid)",
+          "meaning": "mosque"
+        },
+        "final": {
+          "word": "درس (dars)",
+          "meaning": "lesson"
+        }
+      }
+    },
+    {
+      "char": "ش",
+      "sound": "sheen",
+      "isolated": "ش",
+      "initial": "شـ",
+      "medial": "ـشـ",
+      "final": "ـش",
+      "examples": {
+        "isolated": {
+          "word": "شمس (shams)",
+          "meaning": "sun"
+        },
+        "initial": {
+          "word": "شجرة (shajarah)",
+          "meaning": "tree"
+        },
+        "medial": {
+          "word": "مشكلة (mushkilah)",
+          "meaning": "problem"
+        },
+        "final": {
+          "word": "فرش (farsh)",
+          "meaning": "carpet / bedding"
+        }
+      }
+    },
+    {
+      "char": "ص",
+      "sound": "saad",
+      "isolated": "ص",
+      "initial": "صـ",
+      "medial": "ـصـ",
+      "final": "ـص",
+      "examples": {
+        "isolated": {
+          "word": "صبر (sabr)",
+          "meaning": "patience"
+        },
+        "initial": {
+          "word": "صوت (sawt)",
+          "meaning": "voice"
+        },
+        "medial": {
+          "word": "مصر (misr)",
+          "meaning": "Egypt"
+        },
+        "final": {
+          "word": "قرص (qurs)",
+          "meaning": "disk / tablet"
+        }
+      }
+    },
+    {
+      "char": "ض",
+      "sound": "daad",
+      "isolated": "ض",
+      "initial": "ضـ",
+      "medial": "ـضـ",
+      "final": "ـض",
+      "examples": {
+        "isolated": {
+          "word": "ضوء (daw')",
+          "meaning": "light"
+        },
+        "initial": {
+          "word": "ضرب (darb)",
+          "meaning": "hit / ضرب"
+        },
+        "medial": {
+          "word": "أرض (ard)",
+          "meaning": "earth"
+        },
+        "final": {
+          "word": "مرض (marad)",
+          "meaning": "illness"
+        }
+      }
+    },
+    {
+      "char": "ط",
+      "sound": "taa",
+      "isolated": "ط",
+      "initial": "طـ",
+      "medial": "ـطـ",
+      "final": "ـط",
+      "examples": {
+        "isolated": {
+          "word": "طعام (ta'aam)",
+          "meaning": "food"
+        },
+        "initial": {
+          "word": "طريق (tareeq)",
+          "meaning": "road"
+        },
+        "medial": {
+          "word": "مطر (matar)",
+          "meaning": "rain"
+        },
+        "final": {
+          "word": "خط (khatt)",
+          "meaning": "line"
+        }
+      }
+    },
+    {
+      "char": "ظ",
+      "sound": "zaa",
+      "isolated": "ظ",
+      "initial": "ظـ",
+      "medial": "ـظـ",
+      "final": "ـظ",
+      "examples": {
+        "isolated": {
+          "word": "ظلم (zulm)",
+          "meaning": "injustice"
+        },
+        "initial": {
+          "word": "ظن (zann)",
+          "meaning": "assumption"
+        },
+        "medial": {
+          "word": "نظر (nazar)",
+          "meaning": "look / view"
+        },
+        "final": {
+          "word": "حفظ (hifz)",
+          "meaning": "memorization"
+        }
+      }
+    },
+    {
+      "char": "ع",
+      "sound": "ayn",
+      "isolated": "ع",
+      "initial": "عـ",
+      "medial": "ـعـ",
+      "final": "ـع",
+      "examples": {
+        "isolated": {
+          "word": "عين (ayn)",
+          "meaning": "eye"
+        },
+        "initial": {
+          "word": "علم (ilm)",
+          "meaning": "knowledge"
+        },
+        "medial": {
+          "word": "سعيد (sa'eed)",
+          "meaning": "happy"
+        },
+        "final": {
+          "word": "جمع (jam')",
+          "meaning": "gather / جمع"
+        }
+      }
+    },
+    {
+      "char": "غ",
+      "sound": "ghayn",
+      "isolated": "غ",
+      "initial": "غـ",
+      "medial": "ـغـ",
+      "final": "ـغ",
+      "examples": {
+        "isolated": {
+          "word": "غنم (ghanam)",
+          "meaning": "sheep"
+        },
+        "initial": {
+          "word": "غار (ghaar)",
+          "meaning": "cave"
+        },
+        "medial": {
+          "word": "صغير (sagheer)",
+          "meaning": "small"
+        },
+        "final": {
+          "word": "فراغ (faraagh)",
+          "meaning": "emptiness / space"
+        }
+      }
+    },
+    {
+      "char": "ف",
+      "sound": "fa",
+      "isolated": "ف",
+      "initial": "فـ",
+      "medial": "ـفـ",
+      "final": "ـف",
+      "examples": {
+        "isolated": {
+          "word": "فم (fam)",
+          "meaning": "mouth"
+        },
+        "initial": {
+          "word": "فيل (feel)",
+          "meaning": "elephant"
+        },
+        "medial": {
+          "word": "سفر (safar)",
+          "meaning": "travel"
+        },
+        "final": {
+          "word": "خوف (khawf)",
+          "meaning": "fear"
+        }
+      }
+    },
+    {
+      "char": "ق",
+      "sound": "qaaf",
+      "isolated": "ق",
+      "initial": "قـ",
+      "medial": "ـقـ",
+      "final": "ـق",
+      "examples": {
+        "isolated": {
+          "word": "قلب (qalb)",
+          "meaning": "heart"
+        },
+        "initial": {
+          "word": "قلم (qalam)",
+          "meaning": "pen"
+        },
+        "medial": {
+          "word": "سوق (sooq)",
+          "meaning": "market"
+        },
+        "final": {
+          "word": "عشق (ishq)",
+          "meaning": "love (deep)"
+        }
+      }
+    },
+    {
+      "char": "ك",
+      "sound": "kaaf",
+      "isolated": "ك",
+      "initial": "كـ",
+      "medial": "ـكـ",
+      "final": "ـك",
+      "examples": {
+        "isolated": {
+          "word": "كلب (kalb)",
+          "meaning": "dog"
+        },
+        "initial": {
+          "word": "كتاب (kitaab)",
+          "meaning": "book"
+        },
+        "medial": {
+          "word": "مكتب (maktab)",
+          "meaning": "office"
+        },
+        "final": {
+          "word": "ملك (malik)",
+          "meaning": "king"
+        }
+      }
+    },
+    {
+      "char": "ل",
+      "sound": "laam",
+      "isolated": "ل",
+      "initial": "لـ",
+      "medial": "ـلـ",
+      "final": "ـل",
+      "examples": {
+        "isolated": {
+          "word": "لبن (laban)",
+          "meaning": "milk"
+        },
+        "initial": {
+          "word": "لحم (lahm)",
+          "meaning": "meat"
+        },
+        "medial": {
+          "word": "قلم (qalam)",
+          "meaning": "pen"
+        },
+        "final": {
+          "word": "جبل (jabal)",
+          "meaning": "mountain"
+        }
+      }
+    },
+    {
+      "char": "م",
+      "sound": "meem",
+      "isolated": "م",
+      "initial": "مـ",
+      "medial": "ـمـ",
+      "final": "ـم",
+      "examples": {
+        "isolated": {
+          "word": "ماء (maa')",
+          "meaning": "water"
+        },
+        "initial": {
+          "word": "مدرسة (madrasa)",
+          "meaning": "school"
+        },
+        "medial": {
+          "word": "قمر (qamar)",
+          "meaning": "moon"
+        },
+        "final": {
+          "word": "علم (ilm)",
+          "meaning": "knowledge"
+        }
+      }
+    },
+    {
+      "char": "ن",
+      "sound": "noon",
+      "isolated": "ن",
+      "initial": "نـ",
+      "medial": "ـنـ",
+      "final": "ـن",
+      "examples": {
+        "isolated": {
+          "word": "نار (naar)",
+          "meaning": "fire"
+        },
+        "initial": {
+          "word": "نور (noor)",
+          "meaning": "light"
+        },
+        "medial": {
+          "word": "كتاب (kitaab)",
+          "meaning": "book"
+        },
+        "final": {
+          "word": "عين (ayn)",
+          "meaning": "eye"
+        }
+      }
+    },
+    {
+      "char": "ه",
+      "sound": "haa",
+      "isolated": "ه",
+      "initial": "هـ",
+      "medial": "ـهـ",
+      "final": "ـه",
+      "examples": {
+        "isolated": {
+          "word": "هدهد (hudhud)",
+          "meaning": "hoopoe (bird)"
+        },
+        "initial": {
+          "word": "هلال (hilaal)",
+          "meaning": "crescent"
+        },
+        "medial": {
+          "word": "ذهب (dhahab)",
+          "meaning": "gold"
+        },
+        "final": {
+          "word": "وجه (wajh)",
+          "meaning": "face"
+        }
+      }
+    },
+    {
+      "char": "و",
+      "sound": "waaw",
+      "isolated": "و",
+      "initial": "و",
+      "medial": "ـو",
+      "final": "ـو",
+      "examples": {
+        "isolated": {
+          "word": "ولد (walad)",
+          "meaning": "boy"
+        },
+        "initial": {
+          "word": "ورد (ward)",
+          "meaning": "flower"
+        },
+        "medial": {
+          "word": "نور (noor)",
+          "meaning": "light"
+        },
+        "final": {
+          "word": "قمر (qamar)",
+          "meaning": "moon"
+        }
+      }
+    },
+    {
+      "char": "ي",
+      "sound": "yaa",
+      "isolated": "ي",
+      "initial": "يـ",
+      "medial": "ـيـ",
+      "final": "ـي",
+      "examples": {
+        "isolated": {
+          "word": "يوم (yawm)",
+          "meaning": "day"
+        },
+        "initial": {
+          "word": "يد (yad)",
+          "meaning": "hand"
+        },
+        "medial": {
+          "word": "بيت (bayt)",
+          "meaning": "house"
+        },
+        "final": {
+          "word": "علي (ali)",
+          "meaning": "Ali (name)"
+        }
+      }
+    }
+  ]
+}

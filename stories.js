@@ -1,48 +1,44 @@
 // ===== LOAD STORIES =====
-fetch("data.json")
-  .then(res => res.json())
-  .then(data => {
+const dialect = localStorage.getItem("dialect");
 
-    const container = document.getElementById("storyList");
-    container.innerHTML = "";
+if (!dialect) {
+  document.getElementById("storyList").innerHTML = "<p>Select a dialect first</p>";
+} else {
+  fetch(`data/stories/${dialect}.json`)
+    .then(res => res.json())
+    .then(data => {
 
-    // 🔥 Get selected dialect
-    const dialect = localStorage.getItem("dialect");
+      const container = document.getElementById("storyList");
+      container.innerHTML = "";
 
-    if (!dialect) {
-      container.innerHTML = "<p>Select a dialect first</p>";
-      return;
-    }
+      const stories = data.stories;
 
-    // 🔥 New structure: data.stories[dialect]
-    const stories = data.stories?.[dialect];
+      if (!stories || Object.keys(stories).length === 0) {
+        container.innerHTML = "<p>No stories available for this dialect ❌</p>";
+        return;
+      }
 
-    if (!stories || Object.keys(stories).length === 0) {
-      container.innerHTML = "<p>No stories available for this dialect ❌</p>";
-      return;
-    }
+      // ===== DISPLAY STORIES =====
+      Object.keys(stories).forEach(key => {
+        const story = stories[key];
 
-    // ===== DISPLAY STORIES =====
-    Object.keys(stories).forEach(key => {
-      const story = stories[key];
+        const btn = document.createElement("button");
+        btn.className = "story-btn";
+        btn.innerText = story.title;
 
-      const btn = document.createElement("button");
-      btn.className = "story-btn";
-      btn.innerText = story.title;
+        btn.onclick = () => {
+          localStorage.setItem("currentStory", key);
+          window.location.href = "storyViewer.html";
+        };
 
-      btn.onclick = () => {
-        localStorage.setItem("currentStory", key);
-        window.location.href = "storyViewer.html";
-      };
+        container.appendChild(btn);
+      });
 
-      container.appendChild(btn);
+    })
+    .catch(err => {
+      console.error("Error loading stories:", err);
     });
-
-  })
-  .catch(err => {
-    console.error("Error loading stories:", err);
-  });
-
+}
 
 // ===== BACK BUTTON =====
 function goBack() {
