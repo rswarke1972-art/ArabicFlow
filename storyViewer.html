@@ -1,8 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Story | ArabicFlow</title>
+  <title>Story Viewer | ArabicFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -11,15 +15,29 @@
 
 <div class="container">
   <h1 id="storyTitle">📖 Story</h1>
+  
+  <!-- Story content (words) -->
+  <div id="storyContainer" class="rtl-content"></div>
 
-  <!-- Story content -->
-  <div id="storyContainer"></div>
+  <!-- Dialect comparison insights -->
+  <div id="dialectInsightsArea" class="dialect-insights glass-panel" style="display:none;">
+    <h3>💡 Dialect Insights</h3>
+    <div id="insightsList"></div>
+  </div>
+
+  <!-- Story completion button -->
+  <div id="storyCompletionArea" style="text-align:center; margin-top:40px; margin-bottom:20px;">
+    <button id="btnCompleteStory" class="primary-btn" onclick="finishStory()" style="width:100%;">
+      Complete Story & Earn +25 XP 🏁
+    </button>
+  </div>
 </div>
 
 <!-- Popup for word meaning -->
 <div id="popup"></div>
 
-<!-- ✅ New script -->
+<!-- Gamification script must be loaded BEFORE storyViewer.js -->
+<script src="gamification.js"></script>
 <script src="storyViewer.js"></script>
 
 <script>

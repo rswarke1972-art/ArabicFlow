@@ -1,8 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Arabic Characters</title>
+  <title>Arabic Alphabet | ArabicFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,15 +16,19 @@
   <div class="container">
     <h1>Arabic Alphabet 🔤</h1>
 
-    <!-- Character List -->
-    <div id="characterList"></div>
+    <div class="glass-panel" style="margin-top:20px;">
+      <p style="margin-bottom:10px;">Select a character below to explore its isolated, initial, medial, and final forms, listen to its correct pronunciation, and practice writing.</p>
+      
+      <!-- Character List -->
+      <div id="characterList"></div>
+    </div>
   </div>
 
   <script src="characters.js"></script>
 
   <script>
     function goBack() {
-      window.history.back();
+      window.location.href = "index.html";
     }
   </script>
 

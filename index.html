@@ -1,37 +1,278 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ArabicFlow</title>
+  <title>ArabicFlow - Learn Arabic Dialects & Alphabet</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Master Arabic characters, dialects (MSA, Egyptian, Levantine, Gulf, Maghrebi), and stories. Practice writing and typing offline with our Progressive Web App.">
+  <meta name="theme-color" content="#0f172a">
+  
+  <!-- PWA manifest & mobile support -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+  
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <div class="container">
-    <h1>ArabicFlow 🇸🇦</h1>
+  <!-- Online/Offline Status Indicator -->
+  <div id="connectionStatus" class="status-indicator online">
+    <span class="status-dot"></span>
+    <span id="statusText">Online Mode</span>
+  </div>
 
-    <div class="level-buttons">
-
-      <!-- Characters Section -->
-      <button onclick="openCharacters()">Arabic Characters</button>
-
-      <!-- Stories Section -->
-      <button onclick="goToStories()">Stories (Dialects)</button>
-
-      <hr>
-
-      <!-- Features -->
-      <button onclick="location.href='quiz.html'">Quiz Mode</button>
-      <button onclick="location.href='search.html'">Search Word</button>
-      <button onclick="location.href='contact.html'">Contact Us</button>
-
+  <!-- PWA Install Banner -->
+  <div id="installBanner" class="install-banner">
+    <div class="install-content">
+      <span class="install-icon">📱</span>
+      <div>
+        <h4>Install ArabicFlow</h4>
+        <p>Learn Arabic offline on your homescreen</p>
+      </div>
+    </div>
+    <div class="install-actions">
+      <button id="btnInstall" class="primary-mini-btn">Install</button>
+      <button id="btnDismissInstall" class="text-mini-btn">Close</button>
     </div>
   </div>
 
+  <div class="container dashboard-container">
+    
+    <!-- Premium Header -->
+    <header class="app-header">
+      <div class="logo-area">
+        <h1>ArabicFlow <span class="flag">🇸🇦</span></h1>
+        <p class="tagline">Flow into Arabic, dialect by dialect</p>
+      </div>
+      
+      <!-- Daily Streak Badge -->
+      <div id="streakBadge" class="streak-badge">
+        <span class="streak-icon">🔥</span>
+        <span id="streakCountText">0 Day Streak</span>
+      </div>
+    </header>
+
+    <!-- XP & Leveling Card -->
+    <section class="dashboard-card xp-card glass-panel">
+      <div class="level-header">
+        <span class="level-title">Rank & Progress</span>
+        <span id="levelDisplay" class="level-badge">Level 1</span>
+      </div>
+      <div class="xp-bar-container">
+        <div id="xpProgressBar" class="xp-progress-bar" style="width: 0%;"></div>
+      </div>
+      <div class="xp-footer">
+        <span id="xpDisplay">0 / 100 XP</span>
+        <span id="xpToNextText">100 XP to Level 2</span>
+      </div>
+    </section>
+
+    <!-- Main Navigation / Learn Buttons -->
+    <main class="menu-grid">
+      <button onclick="openCharacters()" class="menu-btn characters-btn">
+        <span class="btn-icon">🔤</span>
+        <div class="btn-label-area">
+          <h3>Arabic Alphabet</h3>
+          <p>Learn letters & 4 positions</p>
+        </div>
+      </button>
+
+      <button onclick="goToStories()" class="menu-btn stories-btn">
+        <span class="btn-icon">📚</span>
+        <div class="btn-label-area">
+          <h3>Stories & Dialects</h3>
+          <p>Read regional audio stories</p>
+        </div>
+      </button>
+
+      <button onclick="location.href='keyboard.html'" class="menu-btn keyboard-btn">
+        <span class="btn-icon">⌨️</span>
+        <div class="btn-label-area">
+          <h3>Keyboard Practice</h3>
+          <p>Learn typing Arabic letters</p>
+        </div>
+      </button>
+
+      <button onclick="location.href='quiz.html'" class="menu-btn quiz-btn">
+        <span class="btn-icon">🧪</span>
+        <div class="btn-label-area">
+          <h3>Quiz Mode</h3>
+          <p>Test letter sound mappings</p>
+        </div>
+      </button>
+
+      <button onclick="location.href='search.html'" class="menu-btn search-btn">
+        <span class="btn-icon">🔍</span>
+        <div class="btn-label-area">
+          <h3>Search Dictionary</h3>
+          <p>Look up words by meaning</p>
+        </div>
+      </button>
+
+      <button onclick="location.href='contact.html'" class="menu-btn contact-btn">
+        <span class="btn-icon">📩</span>
+        <div class="btn-label-area">
+          <h3>Contact Us</h3>
+          <p>Share suggestions & bugs</p>
+        </div>
+      </button>
+    </main>
+
+    <!-- Achievement Badges Drawer -->
+    <section class="badges-section glass-panel">
+      <h2>🏆 My Achievements</h2>
+      <div id="badgesContainer" class="badges-grid">
+        <!-- Badges will be generated dynamically by JS -->
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Gamification Engine -->
+  <script src="gamification.js"></script>
+
   <script>
+    // ===== SYSTEM INITIALIZATION =====
+    document.addEventListener("DOMContentLoaded", () => {
+      // 1. Run Streak Calculation
+      updateStreak();
+      
+      // 2. Render UI
+      renderDashboard();
+      
+      // 3. Register Service Worker for PWA
+      registerServiceWorker();
+
+      // 4. Setup PWA Install Banner Listener
+      setupInstallPrompt();
+
+      // 5. Connection Status Listeners
+      window.addEventListener("online", updateConnectionStatus);
+      window.addEventListener("offline", updateConnectionStatus);
+      updateConnectionStatus();
+    });
+
+    // Listen to real-time updates from other parts of the app
+    window.addEventListener("gamificationUpdate", renderDashboard);
+
+    // Render Streak, XP, Level, and Badges
+    function renderDashboard() {
+      const state = getGamificationState();
+      
+      // Streak
+      document.getElementById("streakCountText").innerText = `${state.streakCount} Day Streak`;
+      const streakBadge = document.getElementById("streakBadge");
+      if (state.streakCount > 0) {
+        streakBadge.classList.add("active");
+      } else {
+        streakBadge.classList.remove("active");
+      }
+
+      // Level and XP
+      const lvlInfo = getLevelFromXP(state.xp);
+      document.getElementById("levelDisplay").innerText = `Level ${lvlInfo.level}`;
+      
+      const xpInCurrentLevel = state.xp - lvlInfo.minXp;
+      const xpRequiredForLevel = lvlInfo.maxXp - lvlInfo.minXp;
+      const percentage = Math.min(100, (xpInCurrentLevel / xpRequiredForLevel) * 100);
+      
+      document.getElementById("xpProgressBar").style.width = `${percentage}%`;
+      document.getElementById("xpDisplay").innerText = `${state.xp} XP`;
+      
+      const nextLevelXp = lvlInfo.maxXp - state.xp;
+      document.getElementById("xpToNextText").innerText = `${nextLevelXp} XP to Level ${lvlInfo.level + 1}`;
+
+      // Badges
+      const badgesContainer = document.getElementById("badgesContainer");
+      badgesContainer.innerHTML = "";
+
+      Object.keys(BADGES).forEach(badgeId => {
+        const badge = BADGES[badgeId];
+        const isUnlocked = state.unlockedBadges.includes(badgeId);
+        
+        const badgeEl = document.createElement("div");
+        badgeEl.className = `badge-item ${isUnlocked ? "unlocked" : "locked"}`;
+        badgeEl.title = isUnlocked ? badge.desc : "Locked Milestone";
+        
+        badgeEl.innerHTML = `
+          <div class="badge-icon">${badge.icon}</div>
+          <div class="badge-info">
+            <span class="badge-title">${badge.title}</span>
+            <span class="badge-status">${isUnlocked ? "Completed" : "Locked"}</span>
+          </div>
+        `;
+        badgesContainer.appendChild(badgeEl);
+      });
+    }
+
+    // PWA Install Prompt handling
+    let deferredPrompt;
+    function setupInstallPrompt() {
+      const installBanner = document.getElementById("installBanner");
+      const btnInstall = document.getElementById("btnInstall");
+      const btnDismiss = document.getElementById("btnDismissInstall");
+
+      window.addEventListener("beforeinstallprompt", (e) => {
+        // Prevent default mini-infobar
+        e.preventDefault();
+        // Save event
+        deferredPrompt = e;
+        // Show install banner
+        installBanner.style.display = "flex";
+      });
+
+      btnInstall.addEventListener("click", async () => {
+        if (!deferredPrompt) return;
+        // Show install prompt
+        deferredPrompt.prompt();
+        // Wait for user choices
+        const { outcome } = await deferredPrompt.userChoice;
+        console.log(`User response to install prompt: ${outcome}`);
+        // Clear deferred prompt
+        deferredPrompt = null;
+        installBanner.style.display = "none";
+      });
+
+      btnDismiss.addEventListener("click", () => {
+        installBanner.style.display = "none";
+      });
+    }
+
+    // Service Worker Registration
+    function registerServiceWorker() {
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js")
+            .then(reg => console.log("Service Worker registered successfully: ", reg.scope))
+            .catch(err => console.error("Service Worker registration failed: ", err));
+        });
+      }
+    }
+
+    // Connection Status indicator
+    function updateConnectionStatus() {
+      const statusIndicator = document.getElementById("connectionStatus");
+      const statusText = document.getElementById("statusText");
+      
+      if (navigator.onLine) {
+        statusIndicator.className = "status-indicator online";
+        statusText.innerText = "Online Mode";
+      } else {
+        statusIndicator.className = "status-indicator offline";
+        statusText.innerText = "Offline Mode Active";
+      }
+    }
 
     function openCharacters() {
-      // we can use this later for levels (basic, advanced)
       localStorage.setItem("level", "basic");
       window.location.href = "characters.html";
     }
@@ -39,7 +280,6 @@
     function goToStories() {
       window.location.href = "stories.html";
     }
-
   </script>
 
 </body>

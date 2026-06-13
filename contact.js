@@ -11,20 +11,22 @@ function sendMessage(event) {
 
   // ===== VALIDATION =====
   if (!name || !email || !message) {
-    status.innerText = "⚠️ Please fill all fields.";
+    status.innerText = "⚠️ Please fill in all fields.";
     status.style.color = "orange";
     return;
   }
 
-  if (!email.includes("@")) {
-    status.innerText = "⚠️ Please enter a valid email.";
+  // Rigorous email regex check
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  if (!emailRegex.test(email)) {
+    status.innerText = "⚠️ Please enter a valid email address.";
     status.style.color = "orange";
     return;
   }
 
   // ===== UI LOCK =====
   button.disabled = true;
-  status.innerText = "Sending...";
+  status.innerText = "Sending Message...";
   status.style.color = "white";
 
   const params = { name, email, message };
@@ -36,12 +38,12 @@ function sendMessage(event) {
   )
   .then(() => {
     status.innerText = "✅ Message sent successfully!";
-    status.style.color = "lightgreen";
+    status.style.color = "var(--primary-color)";
     form.reset();
   })
   .catch((error) => {
     status.innerText = "❌ Failed to send message. Try again.";
-    status.style.color = "red";
+    status.style.color = "var(--error-color)";
     console.error(error);
   })
   .finally(() => {

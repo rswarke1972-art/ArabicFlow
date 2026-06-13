@@ -1,27 +1,37 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Stories | ArabicFlow</title>
+  <title>Select Dialect | ArabicFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <button class="back-btn" onclick="goBack()">← Back</button>
 
-<h2>📖 Select Dialect</h2>
-
-<div class="level-buttons">
-  <button onclick="goToDialect('msa')">Modern Standard Arabic</button>
-  <button onclick="goToDialect('egyptian')">Egyptian</button>
-  <button onclick="goToDialect('levantine')">Levantine</button>
-  <button onclick="goToDialect('gulf')">Gulf</button>
-  <button onclick="goToDialect('maghrebi')">Maghrebi (Darija)</button>
+<div class="container">
+  <h1>📖 Select Dialect</h1>
+  
+  <div class="glass-panel" style="margin-top:20px; text-align:center;">
+    <p style="margin-bottom:20px;">Arabic varies significantly by region. Select a dialect below to explore custom stories and pronunciation notes:</p>
+    
+    <div class="level-buttons" style="width:100%;">
+      <button onclick="goToDialect('msa')" style="background:#1e293b; color:white; width:100%; border:1px solid rgba(255,255,255,0.05);">Standard (MSA)</button>
+      <button onclick="goToDialect('egyptian')" style="background:#1e293b; color:white; width:100%; border:1px solid rgba(255,255,255,0.05);">Egyptian (Masri)</button>
+      <button onclick="goToDialect('levantine')" style="background:#1e293b; color:white; width:100%; border:1px solid rgba(255,255,255,0.05);">Levantine (Shami)</button>
+      <button onclick="goToDialect('gulf')" style="background:#1e293b; color:white; width:100%; border:1px solid rgba(255,255,255,0.05);">Gulf (Khaleeji)</button>
+      <button onclick="goToDialect('maghrebi')" style="background:#1e293b; color:white; width:100%; border:1px solid rgba(255,255,255,0.05);">Maghrebi (Darija)</button>
+    </div>
+  </div>
 </div>
 
 <script>
 function goBack() {
-  window.history.back();
+  window.location.href = "index.html";
 }
 
 function goToDialect(dialect) {

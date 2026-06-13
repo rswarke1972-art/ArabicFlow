@@ -1,24 +1,51 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Stories | ArabicFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <button class="back-btn" onclick="goBack()">← Back</button>
 
-<h2>📚 Stories</h2>
-
-<div id="storyList"></div>
+<div class="container">
+  <h1 id="dialectHeader">📚 Stories</h1>
+  
+  <div class="glass-panel" style="margin-top:20px;">
+    <p style="margin-bottom:10px;">Select a story below to practice reading. Click words to hear meanings and dialects comparison.</p>
+    <div id="storyList"></div>
+  </div>
+</div>
 
 <script src="stories.js"></script>
 
 <script>
 function goBack() {
-  window.history.back();
+  window.location.href = "stories.html";
 }
+
+// Dynamically set title based on dialect
+document.addEventListener("DOMContentLoaded", () => {
+  const dialect = localStorage.getItem("dialect") || "";
+  const header = document.getElementById("dialectHeader");
+  
+  const names = {
+    msa: "Modern Standard Arabic (MSA)",
+    egyptian: "Egyptian Dialect",
+    levantine: "Levantine Dialect",
+    gulf: "Gulf Dialect",
+    maghrebi: "Maghrebi (Darija)"
+  };
+  
+  if (names[dialect] && header) {
+    header.innerText = `📖 ${names[dialect]} Stories`;
+  }
+});
 </script>
 
 </body>

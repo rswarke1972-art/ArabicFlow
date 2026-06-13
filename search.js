@@ -89,10 +89,17 @@ function search() {
       <p>${highlighted}</p>
     `;
 
-    // OPTIONAL: click behavior
+    // Premium Click Behavior
     div.onclick = () => {
       if (item.word) {
-        alert(`${item.word}\n\n${item.meaning}`);
+        // Separate Arabic from any transliterated parenthetical content if present
+        const cleanedArabic = item.word.split(" (")[0];
+        document.getElementById("modalWord").innerText = cleanedArabic;
+        document.getElementById("modalMeaning").innerHTML = `
+          <strong>Transliteration:</strong> ${item.word.includes(" (") ? item.word.match(/\(([^)]+)\)/)[1] : "-"}<br>
+          <strong>Meaning:</strong> ${item.meaning}
+        `;
+        document.getElementById("customModal").style.display = "flex";
       }
     };
 

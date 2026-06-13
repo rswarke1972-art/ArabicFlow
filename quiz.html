@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Quiz | ArabicFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,26 +16,41 @@
 <div class="container">
   <h1>Arabic Quiz 🧪</h1>
 
-  <!-- Quiz Type -->
-  <div class="quiz-types">
-    <button onclick="setQuizType('charToSound')">Letter → Sound</button>
-    <button onclick="setQuizType('soundToChar')">Sound → Letter</button>
+  <!-- Quiz Type Selector Card -->
+  <div class="glass-panel" style="margin-top:20px; text-align:center;">
+    <p style="margin-bottom:12px; font-weight:600; color:var(--text-muted);">SELECT MODE</p>
+    <div class="quiz-types">
+      <button id="typeCharToSound" onclick="setQuizType('charToSound')">Letter → Sound</button>
+      <button id="typeSoundToChar" onclick="setQuizType('soundToChar')">Sound → Letter</button>
+    </div>
+
+    <!-- Quiz stats & progress -->
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-top:20px; font-weight:600;">
+      <span id="quizProgress" style="color:var(--text-muted);">Question: 1/10</span>
+      <span id="score" style="color:var(--accent-color);">Score: 0</span>
+    </div>
   </div>
 
-  <h2 id="score">Score: 0</h2>
+  <!-- Quiz Card Area -->
+  <div class="glass-panel" style="text-align:center;">
+    <!-- Question Letter/Sound -->
+    <h2 id="questionChar">?</h2>
 
-  <!-- Question -->
-  <h2 id="questionChar">?</h2>
+    <!-- Options list -->
+    <div id="options"></div>
 
-  <div id="options"></div>
+    <!-- Feedback Message -->
+    <p id="result" style="font-weight:bold; min-height:24px; margin-top:15px;"></p>
 
-  <p id="result"></p>
-
-  <button id="nextBtn" onclick="nextQuestion()" style="display:none;">
-    Next
-  </button>
+    <!-- Next button -->
+    <button id="nextBtn" class="primary-btn" onclick="nextQuestion()" style="display:none; width:100%; margin-top:20px;">
+      Next Question →
+    </button>
+  </div>
 </div>
 
+<!-- Gamification script must be loaded BEFORE quiz.js -->
+<script src="gamification.js"></script>
 <script src="quiz.js"></script>
 
 <script>

@@ -1,0 +1,44 @@
+{
+  "name": "ArabicFlow - Arabic Learning PWA",
+  "short_name": "ArabicFlow",
+  "description": "Learn the Arabic alphabet, dialects, stories, and practice writing and typing offline.",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Arabic Alphabet",
+      "short_name": "Alphabet",
+      "url": "characters.html",
+      "description": "Learn and practice Arabic characters"
+    },
+    {
+      "name": "Quiz Mode",
+      "short_name": "Quiz",
+      "url": "quiz.html",
+      "description": "Test your knowledge of letters and sounds"
+    },
+    {
+      "name": "Word Search",
+      "short_name": "Search",
+      "url": "search.html",
+      "description": "Search vocabulary words"
+    },
+    {
+      "name": "Keyboard Practice",
+      "short_name": "Keyboard",
+      "url": "keyboard.html",
+      "description": "Practice typing Arabic characters"
+    }
+  ]
+}

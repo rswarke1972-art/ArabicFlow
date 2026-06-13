@@ -27,8 +27,8 @@ function loadCharacters() {
   let listDiv = document.getElementById("characterList");
   listDiv.innerHTML = "";
 
-  // 🔥 IMPORTANT: data should be an array now
-  if (!data || data.length === 0) {
+  // Check if characters are defined properly
+  if (!data || !data.characters || data.characters.length === 0) {
     listDiv.innerHTML = `<p>No characters found</p>`;
     return;
   }
@@ -49,10 +49,9 @@ function loadCharacters() {
       window.location.href = "viewer.html"; // detail page
     };
 
-    // ✅ Highlight visited letters
+    // ✅ Highlight visited letters by adding class for CSS styling
     if (localStorage.getItem("visited_" + charObj.char)) {
-      btn.style.background = "#22c55e";
-      btn.style.color = "black";
+      btn.classList.add("visited");
     }
 
     listDiv.appendChild(btn);

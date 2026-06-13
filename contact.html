@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact | ArabicFlow</title>
+  <title>Contact Us | ArabicFlow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,20 +16,22 @@
 <div class="container">
   <h1>Contact ArabicFlow 📩</h1>
 
-  <p>
-    Have feedback, suggestions, or found an issue?  
-    I'd love to hear from you 👇
-  </p>
+  <div class="glass-panel" style="margin-top:20px; text-align:center;">
+    <p style="margin-bottom:20px;">
+      Have feedback, feature requests, or found a bug?  
+      We'd love to hear from you.
+    </p>
 
-  <form id="contactForm">
-    <input type="text" id="name" placeholder="Your Name" required>
-    <input type="email" id="email" placeholder="Your Email" required>
-    <textarea id="message" placeholder="Your Message" required></textarea>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message or Bug Report" required></textarea>
 
-    <button type="submit">Send Message</button>
-  </form>
+      <button type="submit" class="primary-btn" style="width:100%; margin-top:10px;">Send Message</button>
+    </form>
 
-  <p id="status"></p>
+    <p id="status"></p>
+  </div>
 </div>
 
 <!-- EmailJS -->
