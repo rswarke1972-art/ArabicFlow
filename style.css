@@ -350,6 +350,7 @@ p {
 /* Unique menu accents */
 .characters-btn:hover { border-color: var(--accent-color); }
 .stories-btn:hover { border-color: var(--primary-color); }
+.sentence-btn:hover { border-color: #14b8a6; }
 .keyboard-btn:hover { border-color: var(--gold-color); }
 .quiz-btn:hover { border-color: #ec4899; }
 .search-btn:hover { border-color: #a855f7; }

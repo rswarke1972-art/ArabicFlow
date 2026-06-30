@@ -9,6 +9,24 @@
   "orientation": "portrait",
   "icons": [
     {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
       "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
@@ -20,25 +38,29 @@
       "name": "Arabic Alphabet",
       "short_name": "Alphabet",
       "url": "characters.html",
-      "description": "Learn and practice Arabic characters"
+      "description": "Learn and practice Arabic characters",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Quiz Mode",
       "short_name": "Quiz",
       "url": "quiz.html",
-      "description": "Test your knowledge of letters and sounds"
+      "description": "Test your knowledge of letters and sounds",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Word Search",
       "short_name": "Search",
       "url": "search.html",
-      "description": "Search vocabulary words"
+      "description": "Search vocabulary words",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Keyboard Practice",
       "short_name": "Keyboard",
       "url": "keyboard.html",
-      "description": "Practice typing Arabic characters"
+      "description": "Practice typing Arabic characters",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
     }
   ]
 }

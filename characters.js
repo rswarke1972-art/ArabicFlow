@@ -1,6 +1,5 @@
 // ===== GLOBAL DATA =====
 let data = {};
-let characters = data.characters;
 
 // ===== SAVE SCROLL POSITION =====
 window.addEventListener("scroll", () => {

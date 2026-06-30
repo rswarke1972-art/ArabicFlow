@@ -1,4 +1,4 @@
-const CACHE_NAME = "arabicflow-cache-v1";
+const CACHE_NAME = "arabicflow-cache-v3";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
@@ -20,9 +20,13 @@ const ASSETS_TO_CACHE = [
   "./storyViewer.js",
   "./keyboard.html",
   "./keyboard.js",
+  "./sentence.html",
+  "./sentence.js",
   "./manifest.json",
   "./data.json",
   "./icon.svg",
+  "./icon-192.png",
+  "./icon-512.png",
   "./flute.mp3"
 ];
 

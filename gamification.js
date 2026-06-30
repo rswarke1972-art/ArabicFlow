@@ -250,7 +250,7 @@ function showLevelUpNotification(newLevel) {
   }
   
   overlay.innerHTML = `
-    <div style="text-align: center; padding: 40px; border-radius: 20px; background: #1e293b; border: 2px stroke #22c55e; max-width: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); animation: scaleUp 0.4s ease forwards;">
+    <div style="text-align: center; padding: 40px; border-radius: 20px; background: #1e293b; border: 2px solid #22c55e; max-width: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); animation: scaleUp 0.4s ease forwards;">
       <div style="font-size: 80px; animation: bounce 1s infinite;">🎉</div>
       <h1 style="color: #22c55e; margin: 10px 0; font-size: 32px;">LEVEL UP!</h1>
       <p style="font-size: 18px; margin-bottom: 20px;">You reached <strong>Level ${newLevel}</strong>!</p>
@@ -283,7 +283,7 @@ function showBadgeUnlockNotification(badge) {
   overlay.style.animation = "fadeIn 0.5s ease forwards";
   
   overlay.innerHTML = `
-    <div style="text-align: center; padding: 40px; border-radius: 20px; background: #1e293b; border: 2px stroke #eab308; max-width: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); animation: scaleUp 0.4s ease forwards;">
+    <div style="text-align: center; padding: 40px; border-radius: 20px; background: #1e293b; border: 2px solid #eab308; max-width: 400px; box-shadow: 0 10px 30px rgba(0,0,0,0.6); animation: scaleUp 0.4s ease forwards;">
       <div style="font-size: 80px; margin-bottom: 15px;">${badge.icon}</div>
       <h1 style="color: #eab308; margin: 10px 0; font-size: 28px;">ACHIEVEMENT UNLOCKED!</h1>
       <h2 style="font-size: 22px; margin: 5px 0;">${badge.title}</h2>

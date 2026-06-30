@@ -11,7 +11,9 @@
   
   <!-- PWA manifest & mobile support -->
   <link rel="manifest" href="manifest.json">
-  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+  <link rel="apple-touch-icon" href="icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   
@@ -91,6 +93,14 @@
         <div class="btn-label-area">
           <h3>Stories & Dialects</h3>
           <p>Read regional audio stories</p>
+        </div>
+      </button>
+
+      <button onclick="location.href='sentence.html'" class="menu-btn sentence-btn">
+        <span class="btn-icon">🧱</span>
+        <div class="btn-label-area">
+          <h3>Sentence Builder</h3>
+          <p>Build sentences in 5 difficulty levels</p>
         </div>
       </button>
 
